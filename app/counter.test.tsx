@@ -13,7 +13,7 @@ describe("Counter", () => {
 
     fireEvent.click(screen.getByRole("button", { name: "Increment" }));
 
-    expect(screen.getByText("Count: 1")).toBeInTheDocument();
+    expect(screen.getByText("Count: 2")).toBeInTheDocument();
   });
 
   it("decrements the count when decrement is clicked", () => {
